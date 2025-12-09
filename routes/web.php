@@ -28,7 +28,6 @@ Route::middleware('auth')->group(function () {
     Route::middleware('role:admin,manager')->group(function () {
         Route::resource('categories', CategoryController::class);
         Route::resource('products', ProductController::class);
-        Route::get('/products/{product}/print-qr', [ProductController::class, 'printQr'])->name('products.print-qr');
     });
 
     // --- (ADMIN, MANAGER, STAFF) ---

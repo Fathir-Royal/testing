@@ -13,8 +13,8 @@ return new class extends Migration
     {
         Schema::create('product_transaction', function (Blueprint $table) {
 
-            $table->foreignId('transaction_id')->constrained("transactions")->cascadeOnDelete();//jka trsk di hpus, detail hilang
-            $table->foreignId('product_id')->constrained("products")->cascadeOnDelete();//jka prdk di hpus, detail hilang
+            $table->foreignId('transaction_id')->constrained("transactions")->cascadeOnDelete();//jka transaksi di hapus, detail hilang
+            $table->foreignId('product_id')->constrained("products")->cascadeOnDelete();//jka produk di hapus, detail hilang
             $table->integer("quantity");    
             $table->primary(["transaction_id", "product_id"]);
         });

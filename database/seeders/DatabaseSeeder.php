@@ -19,41 +19,41 @@ class DatabaseSeeder extends Seeder
         // --- 1. MEMBUAT AKUN UTAMA (USER SEEDING) ---
         User::create([
             'name' => 'Admin Gudang',
-            'email' => 'admin@gudang.com',
-            'password' => Hash::make('password'),
+            'email' => 'admin@mail.com',
+            'password' => Hash::make('123456'),
             'role' => 'admin',
             'status' => 'approved',
         ]);
 
         User::create([
-            'name' => 'Chief Engineer (Manager)',
-            'email' => 'manager@gudang.com',
-            'password' => Hash::make('password'),
+            'name' => 'Manager',
+            'email' => 'manager@mail.com',
+            'password' => Hash::make('123456'),
             'role' => 'manager',
             'status' => 'approved',
         ]);
 
         User::create([
-            'name' => 'Staff Teknisi',
-            'email' => 'staff@gudang.com',
-            'password' => Hash::make('password'),
+            'name' => 'Staff',
+            'email' => 'staff@mail.com',
+            'password' => Hash::make('123456'),
             'role' => 'staff',
             'status' => 'approved',
         ]);
 
         // Akun SUPPLIER (Wajib ada untuk Restock/Transaksi)
         User::create([
-            'name' => 'PT. Boeing Aerospace',
-            'email' => 'boeing@supplier.com',
-            'password' => Hash::make('password'),
+            'name' => 'Bengkel Sahabat',
+            'email' => 'sahabat@mail.com',
+            'password' => Hash::make('123456'),
             'role' => 'supplier',
             'status' => 'approved', 
         ]);
 
         User::create([
-            'name' => 'Airbus Components Ltd.',
-            'email' => 'airbus@supplier.com',
-            'password' => Hash::make('password'),
+            'name' => 'Bengkel Yanto',
+            'email' => 'yanto@mail.com',
+            'password' => Hash::make('123456'),
             'role' => 'supplier',
             'status' => 'approved',
         ]);

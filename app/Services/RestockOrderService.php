@@ -14,12 +14,12 @@ class RestockOrderService
     {
         return DB::transaction(function () use ($data) {
             
-            // 1. Buat Kepala PO (Purchase Order)
+            // 1. Buat header PO
             $order = RestockOrder::create([
                 'po_number' => $data['po_number'], // Digenerate di controller
                 'order_date' => $data['order_date'],
                 'expected_delivery_date' => $data['expected_delivery_date'] ?? null,
-                'status' => 'pending', // Status awal: Menunggu Konfirmasi Supplier
+                'status' => 'pending',
                 'notes' => $data['notes'] ?? null,
                 'supplier_id' => $data['supplier_id'],
                 'created_by_user_id' => Auth::id(), // Manager yang buat

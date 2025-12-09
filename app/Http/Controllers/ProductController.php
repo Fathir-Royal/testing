@@ -36,7 +36,7 @@ class ProductController extends Controller
         $this->productService->store($request->validated());
 
         return redirect()->route('products.index')
-            ->with('success', 'Produk (Komponen Dirgantara) berhasil ditambahkan.');
+            ->with('success', 'Produk berhasil ditambahkan.');
     }
 
     public function show(Product $product)
@@ -76,10 +76,5 @@ class ProductController extends Controller
             return redirect()->route('products.index')
                 ->with('error', $e->getMessage());
         }
-    }
-
-    public function printQr(Product $product)
-    {
-        return view('products.print-qr', compact('product'));
-    }       
+    }     
 }

@@ -257,46 +257,10 @@
 
                     </div>
 
-                    {{-- KOLOM KANAN: QR CODE, STOK, AKSI --}}
+                    {{-- KOLOM KANAN: STOK DAN AKSI --}}
                     <div class="lg:col-span-1 space-y-6">
 
-                        {{-- 1. KARTU QR CODE (DIGITAL ASSET TAG) --}}
-                        <div
-                            class="bg-[#151B2D] shadow-xl sm:rounded-2xl overflow-hidden border border-[#2D3748] p-6 text-center relative group">
-                            <div
-                                class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500">
-                            </div>
-
-                            <h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">Digital Asset Tag
-                            </h4>
-
-                            <div class="flex justify-center mb-4 p-4 bg-white rounded-xl w-fit mx-auto">
-                                {{-- Generate QR Code --}}
-                                {!! QrCode::size(120)->backgroundColor(255, 255, 255)->color(0, 0, 0)->generate($product->sku) !!}
-                            </div>
-
-                            <p class="text-lg font-black text-white tracking-widest font-mono">{{ $product->sku }}</p>
-                            <p class="text-[10px] text-gray-500 mt-1 mb-4">Scan to track component history</p>
-
-                            {{-- TOMBOL PRINT BARU --}}
-                            <div class="flex justify-center">
-                                <a href="{{ route('products.print-qr', $product) }}" target="_blank"
-                                    class="inline-flex items-center justify-center px-4 py-2 bg-[#1F2937] hover:bg-[#374151] text-gray-300 text-xs font-bold rounded-lg border border-[#4A5568] transition shadow-sm z-10 relative group-hover:border-blue-500/50 group-hover:text-white">
-                                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z">
-                                        </path>
-                                    </svg>
-                                    Print Label
-                                </a>
-                            </div>
-
-                            <div
-                                class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl blur opacity-0 group-hover:opacity-20 transition duration-1000 group-hover:duration-200">
-                            </div>
-                        </div>
-
-                        {{-- 2. KARTU STOK --}}
+                        {{-- 1. KARTU STOK --}}
                         <div class="bg-[#151B2D] shadow-xl sm:rounded-2xl overflow-hidden border border-[#2D3748] p-6">
                             <div class="flex items-center justify-between mb-6">
                                 <h4 class="text-sm font-bold text-gray-400 uppercase tracking-wider">Current Inventory
@@ -359,7 +323,7 @@
                             </div>
                         </div>
 
-                        {{-- 3. KARTU AKSI CEPAT --}}
+                        {{-- 2. KARTU AKSI CEPAT --}}
                         <div class="bg-[#151B2D] shadow-xl sm:rounded-2xl overflow-hidden border border-[#2D3748] p-6">
                             <h4 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Quick Actions</h4>
                             <div class="flex flex-col gap-3">

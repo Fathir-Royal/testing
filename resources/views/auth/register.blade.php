@@ -8,7 +8,7 @@
 
 
         <div>
-            <label for="name" class="block font-medium text-sm text-gray-400">Nama Perusahaan / Kontak</label>
+            <label for="name" class="block font-medium text-sm text-gray-400">Nama Bengkel / Kontak</label>
             <input id="name"
                 class="block mt-1 w-full rounded-lg border-[#4A5568] bg-[#0B1120] text-white placeholder-gray-600 focus:border-blue-500 focus:ring-blue-500 shadow-sm py-2.5"
                 type="text" name="name" :value="old('name')" required autofocus autocomplete="name"

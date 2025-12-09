@@ -13,7 +13,6 @@ class StoreTransactionRequest extends FormRequest
 
     public function rules(): array
     {
-        // PINDAHKAN SEMUA ATURAN DARI CONTROLLER KE SINI
         return [
             'type' => 'required|in:incoming,outgoing',
             'transaction_date' => 'required|date',
